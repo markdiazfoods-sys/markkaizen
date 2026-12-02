@@ -1,0 +1,3 @@
+Pieza viral 02 "Tu IA trabaja como becario" TikTok 9:16, 20 s.
+Guion y analisis: docs/PIEZA_VIRAL_02_MARK_KAIZEN.md
+Regenerar: python3 render.py (reutiliza helpers de ../pieza-viral-01-tiktok).
